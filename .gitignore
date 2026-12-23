@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.exemplo
+__pycache__/
+*.pem
+*.key
